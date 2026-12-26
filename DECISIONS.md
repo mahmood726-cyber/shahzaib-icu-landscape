@@ -1,0 +1,26 @@
+# Overmind Decisions
+
+- **2026-11-10** [DEPENDENCY_ROT] Missing or broken module import: .<4 lines>...
+    )
+ModuleNotFoundError: No module named 'ctgov_con — Action: Check if ctgov_config is installed: pip install ctgov_config
+- **2026-11-12** [DEPENDENCY_ROT] Missing or broken module import: .<4 lines>...
+    )
+ModuleNotFoundError: No module named 'ctgov_con — Action: Check if ctgov_config is installed: pip install ctgov_config
+- **2026-11-14** [DEPENDENCY_ROT] Missing or broken module import: .<4 lines>...
+    )
+ModuleNotFoundError: No module named 'ctgov_con — Action: Check if ctgov_config is installed: pip install ctgov_config
+- **2026-11-21** [DEPENDENCY_ROT] Missing or broken module import: .<4 lines>...
+    )
+ModuleNotFoundError: No module named 'ctgov_con — Action: Check if ctgov_config is installed: pip install ctgov_config
+- **2026-11-30** [DEPENDENCY_ROT] Missing or broken module import: .<4 lines>...
+    )
+ModuleNotFoundError: No module named 'ctgov_con — Action: Check if ctgov_config is installed: pip install ctgov_config
+- **2026-12-08** [DEPENDENCY_ROT] Missing or broken module import: .<4 lines>...
+    )
+ModuleNotFoundError: No module named 'ctgov_con — Action: Check if ctgov_config is installed: pip install ctgov_config
+- **2026-12-16** [DEPENDENCY_ROT] Missing or broken module import: .<4 lines>...
+    )
+ModuleNotFoundError: No module named 'ctgov_con — Action: Check if ctgov_config is installed: pip install ctgov_config
+- **2026-12-24** [DEPENDENCY_ROT] Missing or broken module import: .<4 lines>...
+    )
+ModuleNotFoundError: No module named 'ctgov_con — Action: Check if ctgov_config is installed: pip install ctgov_config
